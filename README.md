@@ -78,12 +78,7 @@ python3 -m http.server 8080
 # 浏览器访问 http://localhost:8080
 ```
 
-### 2. 打包成 APK
-
-- 用 WebToApp 选择「HTML 应用」，把整个目录（`index.html`、`styles.css`、`app.js`）放进去，直接构建即可；
-- 或者在应用里说一句「生成 APK 项目 叫 xxx」，它会在工作区生成一整套 Android 工程（含 GitHub Actions 工作流），推到 GitHub 即可云端出包。
-
-### 3. 配一个模型
+### 2. 配一个模型
 
 设置 → 模型配置：选一家内置服务商 → 粘贴自己的 API Key → 保存。
 不想联网就用默认的「离线演示」引擎，所有工具都在本机跑。
